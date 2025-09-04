@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "836336758353",
+    "project_id": "nyumba-hub",
+    "storage_bucket": "nyumba-hub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836336758353:android:5f6ef864798155de751270",
+        "android_client_info": {
+          "package_name": "com.example.nyumba_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwASaRUNsVole1_5t8nBm-EETYHmHdWA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
